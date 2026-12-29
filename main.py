@@ -5,3 +5,4 @@ def print_excuse():
 
 if __name__ == "__main__":
     print_excuse()
+print('Version 1.1')
