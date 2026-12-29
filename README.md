@@ -6,4 +6,4 @@
 [![reward](https://make.fun/badge/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263/DestriPm/alarm-strike-excuse/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263?utm_source=github&utm_medium=readme&utm_campaign=u-zbgdsb-your-alarm-clock-went-on-strike-one-sentence-65e21263)
 
 One-sentence excuse for alarm clock strike.
-This project provides a simple, humorous excuse for when an alarm clock fails.
+This repository features a humorous, one-sentence excuse for when an alarm clock fails.
