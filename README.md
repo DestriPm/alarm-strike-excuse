@@ -7,3 +7,4 @@
 
 One-sentence excuse for alarm clock strike.
 This repository features a humorous, one-sentence excuse for when an alarm clock fails.
+This repository is maintained to provide a single, humorous excuse when you need it most.
